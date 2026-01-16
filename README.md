@@ -1,18 +1,12 @@
 # Membuat Navigation Bar Responsive
 
-contoh sederhana **Navigation Bar** menggunakan **HTML & CSS** tanpa menggunakan Flexbox.  
-Dibuat **responsive** dengan**media query** untuk tampilan di berbagai ukuran layar.
-
----
+## Membuat navbar responsive dengan tambahan hamburger menu, dan ada interaktif menggunakan javascript DOM
 
 ## Fitur
 
-Menggunakan **HTML semantic** (`header`, `nav`, `ul`, `li`)
-Responsive layout dengan **media query**
-
-menggunakan `block` & `inline-block`
-Tampilan berbeda untuk:
-
+- Responsive layout
+- Hamburger menu untuk layar kecil
+- Interaksi buka & tutup menu menggunakan JavaScript DOM
 - small >= 640 px
 - medium >= 768 px
 - large >= 1024 px
@@ -21,39 +15,20 @@ Tampilan berbeda untuk:
 
 ## Hasil Screenshoot
 
-![Hasil](./screenshot/mobile.png)
+![Hasil](./screenshot/image.png)
+![Hasil](./screenshot/image1.png)
 
-![Hasil](./screenshot/tablet.png)
+![Hasil](./screenshot/image2.png)
 
-![Hasil](./screenshot/dekstop.png)
+![Hasil](./screenshot/image3.png)
 
 ---
 
-## Struktur HTML
+## Cara Menjalankan App
 
-```html
-<header>
-  <div class="title-menu">
-    <h1>Menu</h1>
-  </div>
-  <nav class="nav">
-    <ul class="nav-ul">
-      <li class="nav-list">
-        <a href="#">About</a>
-      </li>
-      <li class="nav-list">
-        <a href="#">Menu</a>
-      </li>
-      <li class="nav-list">
-        <a href="#">Interior</a>
-      </li>
-      <li class="nav-list">
-        <a href="#">Guestbook</a>
-      </li>
-      <li class="nav-list">
-        <a href="#">Contacts</a>
-      </li>
-    </ul>
-  </nav>
-</header>
-```
+- Buka index.html
+- Ubah ukuran layar besar ke kecil
+- maka akan menampilkan navbar menu dan icon hamburger menu
+- klik icon hamburger
+- makan akan menampilkan menu-menu navbar
+- selesai
